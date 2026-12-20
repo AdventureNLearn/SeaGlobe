@@ -191,6 +191,10 @@ Built by AdventureNLearn — [@AdventureNLearn](https://x.com/AdventureNLearn).
 
 ## License
 
-Code: MIT. Original documentation, hand-written route reconstructions, screenshots and walkthrough
+Current code license: [MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0).
+
+MITNC-1.0 is the current license for eligible original SeaGlobe source code and tooling only to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and the SeaGlobe contributors copyright notice remain intact. Contributor-owned material, including StarFire, retains its existing permissions. Geographic datasets, route reconstructions, documentation, imagery, fonts, third-party libraries and other assets retain their existing licenses, public-domain status and attribution. No additional restrictions are imposed on those materials.
+
+Original documentation, hand-written route reconstructions, screenshots and walkthrough
 videos: CC BY 4.0. Third-party libraries, imagery, fonts and datasets keep their own licenses. See
 [LICENSE](LICENSE), [DATA.md](DATA.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
