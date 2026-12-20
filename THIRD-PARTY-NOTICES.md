@@ -6,7 +6,10 @@ NC, ND, SA, "personal use only", or unclear license is bundled. Restricted
 datasets are credited as links under "Go deeper" in the app and are not copied,
 fetched or traced.
 
-SeaGlobe's own source code is MIT. SeaGlobe's original documentation,
+Current code license: [MITNC-1.0](LICENSE-MITNC).
+MITNC-1.0 is the current license for eligible original SeaGlobe source code and tooling only to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and the SeaGlobe contributors copyright notice remain intact. Contributor-owned material, including StarFire, retains its existing permissions. Geographic datasets, route reconstructions, documentation, imagery, fonts, third-party libraries and other assets retain their existing licenses, public-domain status and attribution. No additional restrictions are imposed on those materials.
+
+SeaGlobe's original documentation,
 hand-written route reconstructions, screenshots and walkthrough videos are
 CC BY 4.0. See [LICENSE](LICENSE).
 
