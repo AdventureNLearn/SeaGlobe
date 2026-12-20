@@ -32,3 +32,7 @@ https://creativecommons.org/licenses/by/4.0/
 
 Bundled third-party libraries, imagery, fonts and datasets keep their own licenses.
 See THIRD-PARTY-NOTICES.md, ASSETS-LICENSES.md, DATA.md and licenses/.
+
+---
+Current licensing scope: see LICENSE-MITNC.
+MITNC-1.0 is the current license for eligible original SeaGlobe source code and tooling only to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and the SeaGlobe contributors copyright notice remain intact. Contributor-owned material, including StarFire, retains its existing permissions. Geographic datasets, route reconstructions, documentation, imagery, fonts, third-party libraries and other assets retain their existing licenses, public-domain status and attribution. No additional restrictions are imposed on those materials.
